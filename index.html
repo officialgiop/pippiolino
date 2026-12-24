@@ -9,8 +9,8 @@
 <meta name="description" content="Maglioncini, collarini, borsette e berretti all'uncinetto, lavorati a mano sul modello 3D del tuo cane o del tuo gatto.">
 <meta name="theme-color" content="#d5dfe6">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%23d5dfe6'/%3E%3Cg fill='none' stroke='%236b1030' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='9.5' cy='17' r='4'/%3E%3Ccircle cx='22.5' cy='17' r='4'/%3E%3Ccircle cx='16' cy='11' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-CRZuEvTF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DFigsovN.css">
+  <script type="module" crossorigin src="./assets/index-C6rq94hK.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CK_vNE0U.css">
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -51,7 +51,7 @@
   </section>
 
   <section class="mani" id="mani" aria-labelledby="h-mani">
-    <img src="./img/ragazze.webp" width="1100" height="780" alt="Due etichette lavorate all’uncinetto con i nomi Jessica e Ludovica" loading="lazy">
+    <figure class="foglio"><img src="./img/matita-due.webp" width="1300" height="1127" alt="Disegno a matita: due ragazze sedute a un tavolo davanti alla finestra lavorano all’uncinetto due maglioncini, uno rosso. Un cane seduto le guarda." loading="lazy"><figcaption>Illustrazione a matita, non un ritratto.</figcaption></figure>
     <div>
       <h2 id="h-mani">Quattro mani, e mai due capi uguali.</h2>
       <p>Pippiolino sono Jessica e Ludovica. Lavorano all’uncinetto a mano, un punto dopo l’altro, con la cura che si mette nelle cose fatte per qualcuno.</p>
@@ -60,8 +60,20 @@
     </div>
   </section>
 
+  <figure class="scatti">
+    <div class="filmato">
+      <video id="maniVideo" src="./video/mani.mp4" poster="./img/video-mani.webp" width="720" height="960" muted loop playsinline preload="none" aria-label="Due mani lavorano con l’uncinetto il collo di un maglioncino bordeaux, accanto a un gomitolo"></video>
+      <button type="button" id="maniPlay" hidden>Ferma il video</button>
+    </div>
+    <img src="./img/foto-laboratorio.webp" width="1920" height="1080" alt="Un tavolo rotondo davanti alla finestra con gomitoli bordeaux, panna, blu e grigio, un lavoro iniziato, due sgabelli e un vaso di ulivo" loading="lazy">
+    <figcaption>Video e foto d’atmosfera creati con l’intelligenza artificiale: non sono le mani né il laboratorio di Jessica e Ludovica.</figcaption>
+  </figure>
+
   <section class="come" id="come" aria-labelledby="h-come">
-    <h2 id="h-come">Prima il suo corpo, poi il filo.</h2>
+    <div class="come-testa">
+      <h2 id="h-come">Prima il suo corpo, poi il filo.</h2>
+      <img src="./img/matita-prova.webp" width="1300" height="602" alt="Disegno a matita: un bassotto prova un maglioncino a motivi nordici, accanto a due gomitoli, un uncinetto e un metro da sarta" loading="lazy">
+    </div>
     <ol class="steps">
       <li>
         <figure><img src="./img/passo-foto.webp" width="1200" height="1030" alt="Foto di un Jack Russell di fianco, con nove punti segnati su naso, collo, schiena, petto e zampa" loading="lazy"></figure>
@@ -153,6 +165,22 @@
     <canvas id="manoChart" data-ink="#c9d8cc" role="img" aria-label="Schema all’uncinetto del maglioncino di Argo aperto in piano"></canvas>
   </section>
 
+  <section class="arrivo" id="arrivo" aria-labelledby="h-arrivo">
+    <h2 id="h-arrivo">Poi arriva a casa.</h2>
+    <p>Si scioglie il filo, si apre la carta, lui annusa. Il resto è la misura giusta.</p>
+    <figure>
+      <div class="fila">
+        <img class="alta" src="./img/arrivo-bassotto.webp" width="895" height="1120" alt="Una donna in ginocchio sistema il collo del maglioncino bordeaux addosso a un bassotto" loading="lazy">
+        <img src="./img/arrivo-pacco.webp" width="1248" height="832" alt="Un uomo tira fuori da una scatola un maglioncino blu con il bordo panna, mentre un Jack Russell lo annusa" loading="lazy">
+      </div>
+      <div class="fila">
+        <img src="./img/arrivo-gatto.webp" width="1248" height="832" alt="Un gatto senza pelo con un maglioncino panna riposa in grembo a una signora" loading="lazy">
+        <img class="alta" src="./img/arrivo-borsa.webp" width="895" height="1120" alt="Una donna in cappotto grigio porta al braccio una borsa all’uncinetto con il nome Nina e dentro un chihuahua" loading="lazy">
+      </div>
+      <figcaption>Scene immaginate, create con l’intelligenza artificiale: non sono clienti veri né capi già realizzati.</figcaption>
+    </figure>
+  </section>
+
   <section class="faq" aria-labelledby="h-faq">
     <h2 id="h-faq">Prima di cominciare</h2>
     <div>
@@ -170,7 +198,7 @@
     <p>Fatto a mano da Jessica e Ludovica. Il pippiolino è l’anellino di filo che chiude un bordo all’uncinetto. Piccolo, inutile, e si nota subito quando manca.</p>
     <a class="btn light" href="#atelier-animale">Comincia dal suo corpo</a>
     <p><a href="#laboratorio">Laboratorio, per chi lavora</a></p>
-    <p class="fine">Mock-up dimostrativo. Nome, prezzi, tempi e filati sono provvisori. I capi sono modelli 3D, non fotografie.</p>
+    <p class="fine">Mock-up dimostrativo. Nome, prezzi, tempi e filati sono provvisori. I capi sono modelli 3D, non fotografie, mentre il video delle mani, la foto del laboratorio e le scene di arrivo a casa sono creati con l’intelligenza artificiale.</p>
     <p class="fine" id="credits"></p>
   </footer>
 </div>
