@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pippiolino, uncinetto su misura per cani e gatti</title>
-<meta name="claude:search" content="Sito dimostrativo di accessori all'uncinetto su misura per cani e gatti. Si sceglie un animale, si segnano i punti su una foto, si controllano le misure e si vede il capo lavorato punto per punto su un modello 3D, con preventivo d'esempio e schema all'uncinetto. Pezzi unici fatti a mano da Jessica e Ludovica, stile da atelier.">
-<meta name="claude:search" content="Sito dimostrativo di accessori all’uncinetto su misura per cani e gatti. Si costruisce l’animale in 3D da foto e misure, si sceglie il capo e si vede il preventivo. Nel Laboratorio ogni ordine ha le istruzioni punto per punto, da spuntare. Altri nomi: atelier, negozio, schema uncinetto, gestione ordini.">
+<meta name="claude:search" content="Sito dimostrativo di accessori all'uncinetto su misura per cani e gatti. Si sceglie un animale, si segnano i punti su una foto, si controllano le misure e si vede il capo lavorato punto per punto su un modello 3D, con prezzo di partenza e schema all'uncinetto. Pezzi unici fatti a mano da Jessica e Ludovica, stile da atelier.">
+<meta name="claude:search" content="Sito dimostrativo di accessori all’uncinetto su misura per cani e gatti. Si costruisce l’animale in 3D da foto e misure, si sceglie il capo e si vede il prezzo di partenza. Nel Laboratorio ogni ordine ha le istruzioni punto per punto, da spuntare. Altri nomi: atelier, negozio, schema uncinetto, gestione ordini.">
 <meta name="description" content="Maglioncini, collarini, borsette e berretti all'uncinetto, lavorati a mano sul modello 3D del tuo cane o del tuo gatto.">
-<meta name="theme-color" content="#d5dfe6">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%23d5dfe6'/%3E%3Cg fill='none' stroke='%236b1030' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='9.5' cy='17' r='4'/%3E%3Ccircle cx='22.5' cy='17' r='4'/%3E%3Ccircle cx='16' cy='11' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-C6rq94hK.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CK_vNE0U.css">
+<meta name="theme-color" content="#fbfbfb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%23fbfbfb'/%3E%3Cg fill='none' stroke='%23b0222c' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='9.5' cy='17' r='4'/%3E%3Ccircle cx='22.5' cy='17' r='4'/%3E%3Ccircle cx='16' cy='11' r='4.5'/%3E%3C/g%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-CzTAEpyL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BAJmEq28.css">
 </head>
 <body>
 <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -18,117 +18,114 @@
 <header class="top">
   <a class="brand" href="#inizio" aria-label="Pippiolino, torna alla pagina iniziale">Pippiolino</a>
   <nav aria-label="Principale">
-    <a href="#mani">Chi li fa</a>
     <a href="#capi">I capi</a>
     <a href="#borse">Le borse</a>
     <a href="#come">Come funziona</a>
-    <a href="#freddo">Ha freddo?</a>
-    <a class="btn small" href="#atelier-animale">Apri l’atelier</a>
+    <a href="#mani">Chi siamo</a>
+    <a class="btn small" href="#atelier-foto">Crea il suo capo</a>
   </nav>
 </header>
 
 <main id="contenuto">
 <div id="home">
-  <section class="hero" aria-labelledby="h1">
-    <div class="hero-stage" id="heroStage"></div>
-    <div class="hero-copy">
-      <h1 id="h1">Esiste una taglia sola: la sua.</h1>
-      <p>Capi all’uncinetto per cani e gatti, disegnati sul loro corpo in 3D. Pezzi unici, fatti a mano da Jessica e Ludovica.</p>
-      <div class="row">
-        <a class="btn" href="#atelier-foto">Carica le sue foto</a>
+  <section class="apre" aria-labelledby="h1">
+    <div class="apre-testo">
+      <h1 id="h1">Esiste una taglia sola: la&nbsp;sua.</h1>
+      <p>Capi all’uncinetto per cani e gatti, fatti a mano da Jessica e Ludovica sulle misure del tuo. Uno per volta, mai due uguali.</p>
+      <div class="row wrap">
+        <a class="btn" href="#atelier-foto">Crea il suo capo</a>
         <a class="link" href="#capi">Guarda i capi</a>
       </div>
+      <fieldset class="filo" data-n="a"></fieldset>
+      <p class="apre-nota">Parti da una foto di fianco. Vedi il capo addosso a lui, prima di decidere.</p>
     </div>
-    <div class="hero-knit">
-      <div class="chips" role="group" aria-label="Scegli un animale d’esempio" id="heroPets"></div>
-      <div class="knit">
-        <label for="knitRange">Disfa</label>
-        <input type="range" id="knitRange" min="0" max="1000" value="1000" aria-label="Disfa o lavora il maglioncino" aria-describedby="knitCount">
-        <span aria-hidden="true">Lavora</span>
-      </div>
-      <p id="knitCount" class="count"></p>
+    <div class="apre-disegno">
+      <figure class="tinta"><img src="./img/d-hero.webp" width="1330" height="602" alt="Disegno a matita di un bassotto di profilo con un maglioncino rosso all’uncinetto, da cui parte un filo che arriva al gomitolo"><img class="colore" src="./img/d-hero.webp" width="1330" height="602" alt="" aria-hidden="true"></figure>
     </div>
   </section>
 
-  <section class="mani" id="mani" aria-labelledby="h-mani">
-    <figure class="foglio"><img src="./img/matita-due.webp" width="1300" height="1127" alt="Disegno a matita: due ragazze sedute a un tavolo davanti alla finestra lavorano all’uncinetto due maglioncini, uno rosso. Un cane seduto le guarda." loading="lazy"><figcaption>Illustrazione a matita, non un ritratto.</figcaption></figure>
+  <section class="chi" id="mani" aria-labelledby="h-mani">
+    <figure>
+      <img src="./img/d-due.webp" width="1068" height="1140" alt="Disegno a matita: due ragazze lavorano all’uncinetto davanti alla finestra, una su un maglioncino rosso. Un bassotto le guarda." loading="lazy">
+      <figcaption>Un’illustrazione, non un ritratto.</figcaption>
+    </figure>
     <div>
       <h2 id="h-mani">Quattro mani, e mai due capi uguali.</h2>
-      <p>Pippiolino sono Jessica e Ludovica. Lavorano all’uncinetto a mano, un punto dopo l’altro, con la cura che si mette nelle cose fatte per qualcuno.</p>
-      <p>Il tuo capo nasce dalle misure del tuo animale e porta il suo nome. Per un maglioncino servono circa sette ore e mezza. Poi non se ne fa un altro uguale, perché non c’è un altro uguale a lui.</p>
-      <a class="link" href="#atelier-foto">Fatene uno per il mio</a>
+      <p class="grande">Pippiolino sono Jessica e Ludovica. Lavorano all’uncinetto a mano, un punto dopo l’altro, con la cura che si mette nelle cose fatte per qualcuno.</p>
+      <p>Il tuo capo nasce dalle misure del tuo animale e, se vuoi, porta il suo nome. Non se ne fa un altro uguale, perché non c’è un altro uguale a lui.</p>
     </div>
-  </section>
-
-  <figure class="scatti">
-    <div class="filmato">
-      <video id="maniVideo" src="./video/mani.mp4" poster="./img/video-mani.webp" width="720" height="960" muted loop playsinline preload="none" aria-label="Due mani lavorano con l’uncinetto il collo di un maglioncino bordeaux, accanto a un gomitolo"></video>
-      <button type="button" id="maniPlay" hidden>Ferma il video</button>
-    </div>
-    <img src="./img/foto-laboratorio.webp" width="1920" height="1080" alt="Un tavolo rotondo davanti alla finestra con gomitoli bordeaux, panna, blu e grigio, un lavoro iniziato, due sgabelli e un vaso di ulivo" loading="lazy">
-    <figcaption>Video e foto d’atmosfera creati con l’intelligenza artificiale: non sono le mani né il laboratorio di Jessica e Ludovica.</figcaption>
-  </figure>
-
-  <section class="come" id="come" aria-labelledby="h-come">
-    <div class="come-testa">
-      <h2 id="h-come">Prima il suo corpo, poi il filo.</h2>
-      <img src="./img/matita-prova.webp" width="1300" height="602" alt="Disegno a matita: un bassotto prova un maglioncino a motivi nordici, accanto a due gomitoli, un uncinetto e un metro da sarta" loading="lazy">
-    </div>
-    <ol class="steps">
-      <li>
-        <figure><img src="./img/passo-foto.webp" width="1200" height="1030" alt="Foto di un Jack Russell di fianco, con nove punti segnati su naso, collo, schiena, petto e zampa" loading="lazy"></figure>
-        <h3>Tu lo fotografi di fianco</h3>
-        <p>Segni nove punti sulla foto, dal naso alla zampa, e col metro misuri schiena e torace. Bastano queste due per ricavare le altre.</p>
-      </li>
-      <li>
-        <figure><img src="./img/passo-modello.webp" width="1000" height="760" alt="Il modello 3D dello stesso Jack Russell con gli anelli di misura su collo, torace e vita" loading="lazy"></figure>
-        <h3>Diventa il suo manichino</h3>
-        <p>Dai punti ricaviamo torace, vita, collo e altezza e costruiamo il suo corpo in 3D. Lo giri, lo controlli, correggi i centimetri.</p>
-      </li>
-      <li>
-        <figure><img src="./img/vero-jack.webp" width="1000" height="860" alt="Il modello del Jack Russell con un maglioncino blu e il nome Otto sul fianco" loading="lazy"></figure>
-        <h3>Il capo gli cresce addosso</h3>
-        <p>Ogni giro è misurato su di lui. Jessica e Ludovica ricevono quanti punti fare, dove aumentare e dove cambiare colore.</p>
-      </li>
-    </ol>
-  </section>
-
-  <section class="prove" aria-labelledby="h-prove">
-    <h2 id="h-prove">Dalla foto al capo, addosso a lui.</h2>
-    <ul id="proofs"></ul>
-    <p class="note">Le foto sono di animali veri, libere da diritti. Nomi, misure e prezzi sono d’esempio.</p>
   </section>
 
   <section class="capi" id="capi" aria-labelledby="h-capi">
-    <h2 id="h-capi">Sei capi, nessuna taglia.</h2>
-    <div class="showcase" id="showcase"></div>
-    <p class="note">Prezzi d’esempio, IVA compresa, calcolati dalle ore di lavoro e dal filo: servono a provare il sito, non sono un listino.</p>
+    <div class="testa">
+      <h2 id="h-capi">Sei capi, nessuna taglia.</h2>
+      <fieldset class="filo" data-n="b"></fieldset>
+    </div>
+    <div class="capi-lista" id="showcase"></div>
+    <p class="note">I prezzi sono di partenza, perché ogni animale ha la sua taglia. Quello finale te lo comunichiamo dopo aver guardato misure, colori e materiali. Per ora sono cifre d’esempio, IVA compresa.</p>
+  </section>
+
+  <section class="come" id="come" aria-labelledby="h-come">
+    <h2 id="h-come">Dalla tua foto alle loro mani.</h2>
+    <ol class="passi">
+      <li>
+        <img src="./img/d-passo1.webp" width="1066" height="659" alt="Due mani fotografano di fianco un bassotto con il telefono" loading="lazy">
+        <div><h3>Lo fotografi di fianco</h3>
+        <p>Segni nove punti sulla foto, dal naso alla zampa. Il suo corpo prende forma in 3D, e lo puoi girare.</p></div>
+      </li>
+      <li>
+        <img src="./img/d-passo2.webp" width="1032" height="711" alt="Due mani misurano con il metro il torace del bassotto" loading="lazy">
+        <div><h3>Misuri schiena e torace</h3>
+        <p>Bastano queste due, prese col metro. Ricaviamo le altre e tu puoi correggere ogni centimetro.</p></div>
+      </li>
+      <li>
+        <img src="./img/d-passo3.webp" width="1136" height="960" alt="Due mani lavorano all’uncinetto il collo di un maglioncino rosso" loading="lazy">
+        <div><h3>Jessica e Ludovica lo lavorano</h3>
+        <p>Ricevono il tuo progetto giro per giro: quanti punti fare, dove aumentare, dove cambiare colore.</p></div>
+      </li>
+    </ol>
+    <a class="btn" href="#atelier-foto">Crea il suo capo</a>
+  </section>
+
+  <section class="prova" id="prova" aria-labelledby="h-prova">
+    <div class="prova-testo">
+      <h2 id="h-prova">Lo vedi addosso prima che esista.</h2>
+      <p>Ogni maglia che vedi è un punto da fare. Gira il modello, disfa il maglioncino e rilavoralo con il cursore.</p>
+      <div class="chips" role="group" aria-label="Scegli un animale d’esempio" id="heroPets"></div>
+      <div class="hero-knit">
+        <div class="knit">
+          <label for="knitRange">Disfa</label>
+          <input type="range" id="knitRange" min="0" max="1000" value="1000" aria-label="Disfa o lavora il maglioncino" aria-describedby="knitCount">
+          <span aria-hidden="true">Lavora</span>
+        </div>
+        <p id="knitCount" class="count"></p>
+      </div>
+      <p class="esempi">Non hai una foto a portata di mano? Prova con <a href="#atelier-foto-boxer">un boxer</a>, <a href="#atelier-foto-pastore">un pastore</a> o <a href="#atelier-foto-tigrato">un gatto tigrato</a>.</p>
+    </div>
+    <div class="prova-scena" id="heroStage"></div>
   </section>
 
   <section class="borse" id="borse" aria-labelledby="h-borse">
-    <div class="borse-top">
-      <div id="bagLead"></div>
-      <div class="borse-copy">
-        <h2 id="h-borse">La tua borsa, il suo posto.</h2>
-        <p>Una borsa da donna, da portare a pranzo o in città, con dentro lo spazio giusto per un amico di piccola taglia. La forma e i colori li scegli tu. La misura la decide lui.</p>
-        <p>Jessica e Ludovica la lavorano intorno a una base rigida foderata, così lui sta comodo e la borsa resta in forma. Il peso lo reggono due cinghie nascoste, non il filo.</p>
-        <ul class="plain">
-          <li>Per chi pesa fino a 6 kg, con la testa sempre fuori.</li>
-          <li>Un gancio corto si attacca alla pettorina, mai al collare.</li>
-          <li>Non sostituisce il trasportino in auto o in aereo.</li>
-        </ul>
-        <a class="link" href="#atelier-foto">Fatela sulla sua misura</a>
-      </div>
+    <figure><img src="./img/d-donna.webp" width="654" height="1235" alt="Disegno a matita: una donna in cappotto lungo cammina con una borsa all’uncinetto al braccio, dentro c’è un chihuahua" loading="lazy"></figure>
+    <div class="borse-testo">
+      <h2 id="h-borse">La tua borsa, il suo posto.</h2>
+      <p class="grande">Una borsa da donna, da portare a pranzo o in città, con dentro lo spazio giusto per un amico di piccola taglia. La forma e i colori li scegli tu. La misura la decide lui.</p>
+      <ul class="plain">
+        <li>Per chi pesa fino a 6 kg, con la testa sempre fuori.</li>
+        <li>Base rigida foderata e due cinghie nascoste che reggono il peso.</li>
+        <li>Un gancio corto si attacca alla pettorina, mai al collare.</li>
+        <li>Non sostituisce il trasportino in auto o in aereo.</li>
+      </ul>
     </div>
-    <div class="borse-rest" id="bagRest"></div>
-    <p class="note">Progetto e prezzi d’esempio. Prima di venderla, la borsa va provata con un peso vero.</p>
+    <div class="borse-lista" id="bags"></div>
+    <p class="note">Anche qui il prezzo finale te lo comunichiamo dopo aver guardato misure, colori e materiali. Progetto e cifre d’esempio: prima di venderla, la borsa va provata con un peso vero.</p>
   </section>
 
   <section class="freddo" id="freddo" aria-labelledby="h-freddo">
-    <img src="./foto/neve.webp" alt="Un cane con il muso pieno di neve e un cappottino blu" width="998" height="853" loading="lazy">
+    <figure><img src="./img/d-neve.webp" width="858" height="1155" alt="Disegno a matita: un terrier con il maglioncino rosso guarda cadere la neve" loading="lazy"></figure>
     <div class="freddo-form">
       <h2 id="h-freddo">Ha davvero freddo?</h2>
-      <p>Non tutti hanno bisogno di un maglione. Dicci chi è e che tempo fa.</p>
+      <p>Non tutti hanno bisogno di un maglione, e se non serve te lo diciamo. Dicci chi è e che tempo fa.</p>
       <form id="coldForm">
         <fieldset><legend>Chi è</legend><div class="seg" data-name="species"><label><input type="radio" name="species" value="cane" checked>Cane</label><label><input type="radio" name="species" value="gatto">Gatto</label></div></fieldset>
         <fieldset><legend>Pelo</legend><div class="seg"><label><input type="radio" name="coat" value="nudo">Senza</label><label><input type="radio" name="coat" value="corto" checked>Corto</label><label><input type="radio" name="coat" value="lungo">Folto</label></div></fieldset>
@@ -139,41 +136,36 @@
       <div class="verdict" aria-live="polite">
         <p class="verdict-title" id="coldTitle"></p>
         <p id="coldText"></p>
-        <a class="btn" id="coldCta" href="#atelier-capo"></a>
+        <a class="link" id="coldCta" href="#atelier-capo"></a>
         <p class="fine">Indicazione generale, non un parere veterinario. Se è malato, molto magro o appena operato, chiedi al suo veterinario.</p>
       </div>
     </div>
   </section>
 
-  <section class="gatti" aria-labelledby="h-gatti">
-    <img src="./foto/sphynx.webp" alt="Un gatto senza pelo annusa una pianta alla finestra" width="901" height="683" loading="lazy">
-    <div>
-      <h2 id="h-gatti">Con i gatti andiamo piano.</h2>
-      <p>Un gatto si pulisce, salta, si infila ovunque. Per questo il collarino da gatto ha uno sgancio che si apre se resta impigliato, e un maglioncino lo proponiamo solo quando ha senso: senza pelo, rasato, su consiglio del veterinario.</p>
-      <p>Sempre con te in casa, e se si blocca o si agita si toglie subito.</p>
-      <a class="link" href="#atelier-animale-gatto">Comincia dal tuo gatto</a>
-    </div>
-  </section>
-
   <section class="mano" aria-labelledby="h-mano">
-    <div class="mano-copy">
-      <h2 id="h-mano">Il 3D conta i punti. Jessica e Ludovica li fanno.</h2>
-      <p>Questo è il maglioncino di Argo, il bassotto in apertura, disteso in piano. Ogni crocetta è un punto basso, ogni riga è un giro: si allarga sul torace e si stringe verso la vita, come lui.</p>
+    <div class="mano-testo">
+      <h2 id="h-mano">Il modello conta i punti. Jessica e Ludovica li fanno.</h2>
+      <p>Questo è il maglioncino di Argo, il bassotto, disteso in piano. Ogni crocetta è un punto basso, ogni riga è un giro: si allarga sul torace e si stringe verso la vita, come lui.</p>
       <dl id="manoStats"></dl>
       <a class="link" href="#laboratorio">Guarda le istruzioni di lavoro</a>
     </div>
-    <canvas id="manoChart" data-ink="#c9d8cc" role="img" aria-label="Schema all’uncinetto del maglioncino di Argo aperto in piano"></canvas>
+    <canvas id="manoChart" data-ink="#d6d6d6" role="img" aria-label="Schema all’uncinetto del maglioncino di Argo aperto in piano"></canvas>
+    <figure class="filmato">
+      <video id="maniVideo" src="./video/mani.mp4" poster="./img/video-mani.webp" width="720" height="960" muted loop playsinline preload="none" aria-label="Due mani lavorano con l’uncinetto il collo di un maglioncino bordeaux, accanto a un gomitolo"></video>
+      <button type="button" id="maniPlay" hidden>Ferma il video</button>
+      <figcaption><strong>A mano, un punto dopo l’altro.</strong>Video creato con l’intelligenza artificiale: non sono le loro mani.</figcaption>
+    </figure>
   </section>
 
   <section class="arrivo" id="arrivo" aria-labelledby="h-arrivo">
-    <h2 id="h-arrivo">Poi arriva a casa.</h2>
-    <p>Si scioglie il filo, si apre la carta, lui annusa. Il resto è la misura giusta.</p>
+    <div class="testa">
+      <h2 id="h-arrivo">Poi arriva a casa.</h2>
+      <p>Si scioglie il filo, si apre la carta, lui annusa. Il resto è la misura giusta.</p>
+    </div>
     <figure>
       <div class="fila">
         <img class="alta" src="./img/arrivo-bassotto.webp" width="895" height="1120" alt="Una donna in ginocchio sistema il collo del maglioncino bordeaux addosso a un bassotto" loading="lazy">
         <img src="./img/arrivo-pacco.webp" width="1248" height="832" alt="Un uomo tira fuori da una scatola un maglioncino blu con il bordo panna, mentre un Jack Russell lo annusa" loading="lazy">
-      </div>
-      <div class="fila">
         <img src="./img/arrivo-gatto.webp" width="1248" height="832" alt="Un gatto senza pelo con un maglioncino panna riposa in grembo a una signora" loading="lazy">
         <img class="alta" src="./img/arrivo-borsa.webp" width="895" height="1120" alt="Una donna in cappotto grigio porta al braccio una borsa all’uncinetto con il nome Nina e dentro un chihuahua" loading="lazy">
       </div>
@@ -181,26 +173,36 @@
     </figure>
   </section>
 
-  <section class="faq" aria-labelledby="h-faq">
+  <section class="faq" id="domande" aria-labelledby="h-faq">
     <h2 id="h-faq">Prima di cominciare</h2>
     <div>
-      <details><summary>Il mio non sta fermo un secondo. Come faccio la foto?</summary><p>In piedi, di fianco, con il telefono all’altezza della sua schiena e qualcuno davanti con un biscotto. Fai una raffica e scegli lo scatto in cui le quattro zampe toccano terra.</p></details>
       <details><summary>Bastano davvero le foto?</summary><p>Danno la forma, non i centimetri. Per questo ti chiediamo di misurare col metro la schiena e il torace: se in foto non è proprio di profilo, il torace vero corregge l’errore. Nell’atelier ogni misura dice se è stimata o presa da te.</p></details>
+      <details><summary>Il mio non sta fermo un secondo. Come faccio la foto?</summary><p>In piedi, di fianco, con il telefono all’altezza della sua schiena e qualcuno davanti con un biscotto. Fai una raffica e scegli lo scatto in cui le quattro zampe toccano terra.</p></details>
       <details><summary>E se ha il pelo molto lungo?</summary><p>Nella foto il pelo sembra corpo e il capo verrebbe largo. Il metro, appoggiato alla pelle, corregge l’errore.</p></details>
-      <details><summary>Perché costa così?</summary><p>Perché è tempo di qualcuno. Un maglioncino chiede circa sette ore e mezza di lavoro, poi ci sono il modello, il filo e le rifiniture. Nel riepilogo dell’atelier vedi il prezzo voce per voce.</p></details>
+      <details><summary>Va bene anche per i gatti?</summary><p>Sì, ma con i gatti andiamo piano. Il collarino ha uno sgancio che si apre se resta impigliato, e un maglioncino lo proponiamo solo quando ha senso: senza pelo, rasato, su consiglio del veterinario. Sempre con te in casa, e se si blocca o si agita si toglie subito. <a href="#atelier-animale-gatto">Comincia dal tuo gatto</a>.</p></details>
+      <details><summary>Quanto costa?</summary><p>Perché è fatto a mano, punto per punto, per un animale solo. Per questo trovi un prezzo di partenza: un chihuahua e un pastore non chiedono lo stesso filo. Guardiamo misure, colori, materiali e lavorazione, poi ti comunichiamo il prezzo finale.</p></details>
       <details><summary>Dove vanno le mie foto?</summary><p>In questa versione di prova da nessuna parte: restano nel tuo browser e spariscono quando chiudi la pagina.</p></details>
       <details><summary>Posso già ordinare?</summary><p>Non ancora. Questo è un mock-up: puoi provare tutto il percorso fino alle istruzioni di lavoro, ma non parte nessun ordine vero e nessun pagamento.</p></details>
     </div>
   </section>
 
+  <section class="chiude" aria-labelledby="h-chiude">
+    <img src="./img/d-sonno.webp" width="841" height="418" alt="Disegno a matita: il bassotto dorme acciambellato nel suo maglioncino rosso, accanto al gomitolo" loading="lazy">
+    <h2 id="h-chiude">Il suo non esiste ancora.</h2>
+    <p>Comincia da una foto. Il resto lo facciamo a mano.</p>
+    <a class="btn" href="#atelier-foto">Crea il suo capo</a>
+  </section>
+
   <footer>
-    <p class="big">Pippiolino</p>
-    <p>Fatto a mano da Jessica e Ludovica. Il pippiolino è l’anellino di filo che chiude un bordo all’uncinetto. Piccolo, inutile, e si nota subito quando manca.</p>
-    <a class="btn light" href="#atelier-animale">Comincia dal suo corpo</a>
-    <p><a href="#laboratorio">Laboratorio, per chi lavora</a></p>
-    <p class="fine">Mock-up dimostrativo. Nome, prezzi, tempi e filati sono provvisori. I capi sono modelli 3D, non fotografie, mentre il video delle mani, la foto del laboratorio e le scene di arrivo a casa sono creati con l’intelligenza artificiale.</p>
+    <div class="pie">
+      <p class="big">Pippiolino</p>
+      <p>Fatto a mano da Jessica e Ludovica. Il pippiolino è l’anellino di filo che chiude un bordo all’uncinetto. Piccolo, inutile, e si nota subito quando manca.</p>
+      <p><a href="#laboratorio">Laboratorio, per chi lavora</a></p>
+    </div>
+    <p class="fine">Mock-up dimostrativo. Nome, prezzi e filati sono provvisori. I disegni a matita, il video delle mani e le scene di arrivo a casa sono creati con l’intelligenza artificiale. Il modello che si gira è 3D.</p>
     <p class="fine" id="credits"></p>
   </footer>
+
 </div>
 
 <section id="lab" hidden aria-label="Laboratorio"></section>
